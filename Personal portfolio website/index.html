@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio | Task-04</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1 class="logo">MyPortfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section home">
+    <div class="home-content">
+      <h2>Hello, I'm <span class="highlight">MD SAHIN HOQUE</span></h2>
+      <h3>Web Developer & Designer</h3>
+      <p>I design and build beautiful, responsive websites with modern web technologies.</p>
+      <button onclick="scrollToSection('projects')">View My Work</button>
+    </div>
+    <div class="home-img">
+      <img src="/Personal portfolio website/Images/MY_pic.jpg" alt="Profile Photo" />
+    </div>
+  </section>
+  <!-- About Section -->
+<section id="about" class="section about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate and creative web developer with strong skills in HTML, CSS, JavaScript, and modern web frameworks.
+    I love turning ideas into interactive digital experiences and crafting responsive, user-friendly designs.
+  </p>
+
+  <div class="about-info">
+    <div>
+      <h3>Education</h3>
+      <p>
+        <strong>Higher Secondary</strong> — Passed in 2022<br>
+        <span style="color:#00f5a0;">Final Percentage: 86.8%</span><br><br>
+
+        <strong>Diploma in Information Technology (DIT)</strong> — Specializing in web design and development<br>
+        <span style="color:#00f5a0;">Final Percentage: 90%</span><br><br>
+
+        <strong>B.Tech in Computer Science and Engineering</strong> — Currently in 4th Year
+      </p>
+    </div>
+
+    <div>
+      <h3>Experience</h3>
+      <p>Fresher — actively learning and building creative web applications to gain professional experience.</p>
+    </div>
+  </div>
+
+  <!-- Skills Section -->
+  <div class="skills-section">
+    <h3>Skills</h3>
+    
+    <div class="skill-category">
+      <h4>Programming Languages</h4>
+      <ul class="skills-list">
+        <li>Python</li>
+        <li>C</li>
+        <li>C++</li>
+        <li>Java</li>
+      </ul>
+    </div>
+
+    <div class="skill-category">
+      <h4>Web Development</h4>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </div>
+
+    <div class="skill-category">
+      <h4>Tools</h4>
+      <ul class="skills-list">
+        <li>Git</li>
+        <li>VS Code</li>
+        <li>MySQL</li>
+      </ul>
+    </div>
+  </div>
+</section>
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <h2>My Projects</h2>
+    <div class="project-list">
+        <div class="project-card">
+            <h3>Responsive Landing Page</h3>
+            <p>A fully responsive and modern landing page built using HTML, CSS, and JavaScript — optimized for all devices.</p>
+        </div>
+        <div class="project-card">
+      <h3>Stopwatch Web Application</h3>
+      <p>A stopwatch web app with unique round design and Indian flag color theme, built using HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="project-card">
+      <h3>Tic-Tac-Toe Web Application</h3>
+      <p>An interactive Tic-Tac-Toe game built using HTML, CSS, and JavaScript — designed for two players with smart UI effects.</p>
+    </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio built using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Bank Management System</h3>
+        <p>A secure banking dashboard with account management features.</p>
+      </div>
+      <div class="project-card">
+        <h3>Healthcare Landing Page</h3>
+        <p>A modern, responsive landing page for a medical website.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 - Md Sahin Hoque</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
